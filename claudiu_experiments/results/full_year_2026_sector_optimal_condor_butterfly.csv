@@ -1,0 +1,21 @@
+sector,structure,best_horizon,optimal_k_sigma,optimal_wing_offset,wing_label,optimal_stop_mult,stop_label,n_events,win_rate_pct,mean_rom_pct,sharpe_ann,max_dd_pct
+Energy,Iron Butterfly (k=0),3W Prior (t=-15d),0.0,0.5,+0.50σ Wings,1.5,1.5x Credit,12,50.0,1.73,0.11,-1.51
+Energy,Iron Condor (k>0),1W Prior (t=-5d),1.25,0.75,+0.75σ Wings,0.5,0.5x Credit,12,75.0,3.5,1.31,-0.14
+Energy,Uncovered Straddle,1W Prior (t=-5d),0.0,0.0,Uncovered (No Wings),0.5,0.5x Credit,12,50.0,1.14,0.04,-0.92
+Energy,Uncovered Strangle,1W Prior (t=-5d),1.25,0.0,Uncovered (No Wings),0.5,0.5x Credit,12,83.3,2.8,1.1,-0.25
+Financials,Iron Butterfly (k=0),1W Prior (t=-5d),0.0,1.5,+1.50σ Wings,1.5,1.5x Credit,20,65.0,9.8,0.74,-2.82
+Financials,Iron Condor (k>0),1W Prior (t=-5d),1.25,1.0,+1.00σ Wings,99.0,No Stop (Hold),20,90.0,5.16,1.74,-0.54
+Financials,Uncovered Straddle,1W Prior (t=-5d),0.0,0.0,Uncovered (No Wings),2.0,2.0x Credit,20,65.0,4.85,0.93,-0.88
+Financials,Uncovered Strangle,1W Prior (t=-5d),1.25,0.0,Uncovered (No Wings),99.0,No Stop (Hold),20,95.0,4.11,1.85,-0.24
+Healthcare,Iron Butterfly (k=0),1W Prior (t=-5d),0.0,1.5,+1.50σ Wings,1.5,1.5x Credit,32,56.2,0.65,0.05,-4.08
+Healthcare,Iron Condor (k>0),1W Prior (t=-5d),0.75,0.75,+0.75σ Wings,1.5,1.5x Credit,32,71.9,4.34,1.16,-1.87
+Healthcare,Uncovered Straddle,1W Prior (t=-5d),0.0,0.0,Uncovered (No Wings),1.0,1.0x Credit,32,59.4,0.51,0.05,-2.54
+Healthcare,Uncovered Strangle,1W Prior (t=-5d),0.75,0.0,Uncovered (No Wings),1.5,1.5x Credit,32,71.9,3.36,1.2,-1.2
+Retail,Iron Butterfly (k=0),1W Prior (t=-5d),0.0,1.5,+1.50σ Wings,1.0,1.0x Credit,16,62.5,6.49,0.6,-4.88
+Retail,Iron Condor (k>0),3W Prior (t=-15d),1.5,1.5,+1.50σ Wings,99.0,No Stop (Hold),16,93.8,3.03,1.78,-0.48
+Retail,Uncovered Straddle,1W Prior (t=-5d),0.0,0.0,Uncovered (No Wings),0.5,0.5x Credit,16,68.8,2.58,0.49,-1.99
+Retail,Uncovered Strangle,3W Prior (t=-15d),1.5,0.0,Uncovered (No Wings),99.0,No Stop (Hold),16,93.8,3.31,1.62,-0.52
+Tech,Iron Butterfly (k=0),3W Prior (t=-15d),0.0,0.75,+0.75σ Wings,1.0,1.0x Credit,73,32.9,-3.43,-0.64,-18.54
+Tech,Iron Condor (k>0),3W Prior (t=-15d),0.25,0.5,+0.50σ Wings,1.5,1.5x Credit,73,37.0,-3.04,-0.64,-16.9
+Tech,Uncovered Straddle,3W Prior (t=-15d),0.0,0.0,Uncovered (No Wings),0.5,0.5x Credit,73,34.2,-5.93,-1.66,-14.25
+Tech,Uncovered Strangle,3W Prior (t=-15d),0.25,0.0,Uncovered (No Wings),0.5,0.5x Credit,73,31.5,-6.29,-1.57,-15.07

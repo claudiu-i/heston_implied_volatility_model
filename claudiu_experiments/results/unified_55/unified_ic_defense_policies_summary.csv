@@ -1,0 +1,7 @@
+Defined-Risk IC Policy,Breaches,Challenged Win (%),Recovery Rate (%),Mean PnL ($),Total PnL ($),Mean ROI on IC Max Risk (%),Mean Notional ROI (%),Median Notional ROI (%),Max Single Loss ($)
+IC-1. Hard Close Iron Condor on Reaction Day,35,20.0,0.0,-471.59,-16505.63,-35.48,-1.94,-1.13,-3763.38
+IC-2. Passive Hold IC to Friday Expiration,35,25.7,11.4,-488.71,-17104.83,-33.67,-1.89,-1.03,-3839.22
+"IC-3. Calendar Roll Put Spread (+30d, Same Strikes)",35,34.3,22.9,-532.99,-18654.58,-44.91,-2.18,-2.72,-5891.1
+"IC-4. Roll Put Spread Down & Out (+30d, 0.75σ)",35,40.0,20.0,-300.5,-10517.51,-21.9,-1.1,-0.47,-3064.4
+IC-5. Recenter Full 4-Leg Iron Condor (+30d),35,62.9,42.9,2.54,88.91,-0.8,0.11,0.73,-2953.99
+IC-6. Monetize Put Wing + Roll into Wheel (+30d CC),35,48.6,37.1,77.75,2721.08,-1.62,0.39,-0.19,-4249.33

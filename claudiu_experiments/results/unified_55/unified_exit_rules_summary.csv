@@ -1,0 +1,11 @@
+Exit Rule,Strangle Stop (%),Strangle Win (%),Strangle Mean ROI (%),Strangle Sharpe,Strangle MaxDD (%),IC Stop (%),IC Win (%),IC Mean ROI (%),IC Sharpe,IC MaxDD (%)
+1. Exit Day After Earnings (t=+1d Close),0.0,77.2,3.3,1.56,-5.91,0.0,74.4,4.48,1.25,-13.32
+"2. Tight 1.0x Credit Stop (Open+Close, 75% PT)",15.5,75.3,4.33,2.34,-3.21,20.1,74.4,6.87,2.17,-4.73
+"3. Moderate 1.5x Credit Stop (Open+Close, 75% PT)",11.4,77.2,4.36,2.32,-3.26,13.7,76.3,6.43,1.91,-6.54
+"4. Standard 2.0x Credit Stop (Open+Close, 75% PT)",7.3,78.5,4.3,1.96,-4.05,10.5,77.2,6.82,1.93,-8.42
+"5. Patient 2.0x Credit Stop (4PM Close Only, 75% PT)",6.4,79.0,4.18,1.91,-4.06,8.7,77.6,6.53,1.79,-9.49
+6. 50% Profit Target (Pre+Post) + 1.5x Stop,10.5,84.9,4.74,2.51,-2.26,12.8,81.3,6.67,1.94,-5.07
+7. Stock Corridor ±1.00σ Stop + 75% PT,27.4,69.4,4.64,2.48,-2.76,27.4,68.9,6.39,2.08,-4.89
+8. Hybrid Watcher: ±1.25σ Stock Stop + 75% PT,16.0,76.3,4.63,2.6,-3.21,16.0,75.8,6.37,1.98,-8.07
+9. Stock Corridor ±1.50σ Stop + 75% PT,8.2,78.5,4.16,1.92,-4.05,8.2,77.2,6.45,1.76,-9.44
+10. Passive Hold to Friday Expiration (No Stop),0.0,77.6,4.47,1.98,-4.12,0.0,75.3,7.06,1.94,-8.61

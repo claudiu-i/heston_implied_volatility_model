@@ -1,0 +1,5 @@
+quarter,n_events,inside_1sigma_pct,straddle_1w_win_pct,straddle_1w_mean_rom,strangle_3w_1sig_win_pct,strangle_3w_1sig_mean_rom,strangle_1w_1sig_win_pct,strangle_1w_1sig_mean_rom,iron_condor_1w_win_pct,iron_condor_1w_mean_rom,strangle_eve_1sig_win_pct,strangle_eve_1sig_mean_rom,runup_10d_mean_ret,combo_win_pct,combo_mean_ret
+2026-Q1 (Jan–Mar),39,56.4,41.0,-6.56,53.8,-7.66,53.8,-9.28,53.8,-11.64,46.2,-11.78,19.84,59.0,-2.53
+2026-Q2 (Apr–Jun),39,53.8,53.8,-4.98,53.8,-6.67,66.7,-2.84,66.7,-2.99,56.4,-9.81,24.99,66.7,3.07
+2026-Q3 (Jul–Sep),39,59.0,53.8,-5.56,64.1,-2.0,66.7,-8.16,69.2,-7.16,48.7,-7.85,-3.3,51.3,-5.72
+2026-Q4 / Oct–Dec,36,69.4,55.6,-4.66,38.9,-11.99,69.4,-4.77,69.4,-4.85,69.4,-7.09,10.42,69.4,-0.91

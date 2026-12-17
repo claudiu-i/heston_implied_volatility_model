@@ -1,0 +1,20 @@
+Strategy,Category,Trades,Win Rate (%),Mean ROI (%),Median ROI (%),Std ROI (%),Profit Factor,Ann. Sharpe,Ann. Sortino,Max DD (%),Ending Equity ($100k)
+1. Uncovered 1W 0.75σ Strangle (Stop-Out),Uncovered (Benchmark),219,78.5,4.3,7.78,17.16,1.95,1.97,4.13,-4.05,138470.36
+2. Uncovered 1W 0.75σ Strangle + Recenter Defense,Uncovered + Active Defense,219,84.0,6.44,8.62,17.26,2.73,2.61,7.18,-3.49,163080.39
+3. Uncovered 1W 0.75σ Strangle + Wheel Defense,Uncovered + Active Defense,219,82.2,6.1,8.04,14.84,3.01,2.7,7.9,-3.49,159005.4
+4. Uncovered 3W 0.75σ Strangle (Stop-Out),Uncovered (Benchmark),219,70.8,4.14,11.57,25.37,1.5,1.27,2.25,-11.93,136177.7
+5. Uncovered 1W ATM Straddle (Stop-Out),Uncovered (Benchmark),219,67.6,3.43,5.71,15.77,1.77,1.67,3.85,-4.26,129658.72
+6. Uncovered Eve 1.00σ Strangle (Stop-Out),Uncovered (Benchmark),219,78.1,0.37,3.98,14.03,1.08,0.26,0.33,-4.4,102607.42
+7. Iron Condor 1W 0.75σ (Stop-Out Only),Alpaca L3 Defined-Risk,219,75.8,6.37,18.65,29.32,1.65,1.98,5.07,-8.07,160971.57
+8. Iron Condor 1W 0.75σ + Recenter IC Defense,Alpaca L3 + Active Defense,219,83.6,11.22,19.89,26.46,2.66,2.83,12.72,-4.34,233657.87
+9. Iron Condor 1W 0.75σ + Wing-to-Wheel Defense,Alpaca L3 + Active Defense,219,81.3,11.53,18.58,22.48,3.41,3.08,15.31,-4.7,239986.4
+10. Iron Condor 1W 0.75σ + Adaptive Defense,Alpaca L3 + Active Defense,219,84.0,12.19,19.78,24.5,3.11,3.03,15.5,-4.34,252084.7
+11. Iron Condor 1W 0.50σ (Stop-Out Only),Alpaca L3 Defined-Risk,219,68.0,7.27,23.16,38.36,1.55,1.7,3.88,-8.82,171111.54
+12. Iron Condor 3W 0.75σ (Stop-Out Only),Alpaca L3 Defined-Risk,219,67.6,1.95,22.59,34.7,1.13,0.4,0.56,-22.44,114290.86
+13. Iron Butterfly 1W ATM (Stop-Out Only),Alpaca L3 Defined-Risk,219,51.1,4.6,3.02,39.26,1.33,1.06,2.19,-14.28,139383.25
+14. Iron Condor Eve 0.75σ (Stop-Out Only),Alpaca L3 Defined-Risk,219,71.2,1.41,13.27,28.78,1.13,0.56,0.78,-9.26,110212.79
+"15. Cash-Secured Put (1W 0.75σ, Wheel Stage 1)",Alpaca L3 Covered/Wheel,219,84.9,0.29,0.8,2.29,1.5,0.82,1.3,-0.9,102202.15
+"16. Covered Call (1W 0.75σ, Buy-Write)",Alpaca L3 Covered/Wheel,219,59.4,0.64,1.81,5.47,1.34,0.9,1.88,-1.5,104990.88
+17. Covered Strangle (Full Cash-Secured),Alpaca L3 Covered/Wheel,219,64.8,0.47,1.31,3.7,1.4,0.9,1.73,-1.18,103622.81
+18. Covered Strangle (Portfolio Margin),Alpaca L3 Covered/Wheel,219,64.8,1.31,3.71,10.44,1.4,0.98,1.91,-3.32,110430.31
+19. Long ATM Straddle Control (1W -> Exp),Long Volatility Control,219,32.0,-16.22,-30.38,66.43,0.54,-1.79,-1.84,-74.73,27124.34

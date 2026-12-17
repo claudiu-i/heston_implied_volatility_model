@@ -1,0 +1,7 @@
+Strategy,Trades,Win Rate (%),Mean ROI (%),Median ROI (%),Profit Factor,Annualized Sharpe,Sortino Ratio,Max Drawdown (%),Ending Equity ($100k)
+1. Uncovered Short Strangle (1W 0.75σ),153,69.9,-2.07,7.55,0.78,-1.26,-1.41,-14.42,88831.48
+"2. Defined-Risk Iron Condor (1W 0.75σ, +1.0σ Wings)",153,68.6,-1.44,28.45,0.93,-0.36,-0.35,-21.35,90219.26
+3. Cash-Secured Put (CSP / Wheel Stage 1),153,79.7,-0.15,0.88,0.86,-0.54,-0.5,-1.69,99193.1
+4. Covered Call (Buy-Write Benchmark),153,56.9,-0.11,1.0,0.96,-0.16,-0.2,-2.97,99385.68
+5. Covered Strangle (Fully Cash-Secured: Stock + CSP),153,60.8,-0.12,1.11,0.94,-0.26,-0.29,-2.27,99324.16
+"6. Covered Strangle (Portfolio Margin: 50% Stock, 20% Put)",153,60.8,-0.36,3.1,0.93,-0.27,-0.3,-6.32,97923.63

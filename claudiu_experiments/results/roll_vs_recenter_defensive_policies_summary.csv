@@ -1,0 +1,6 @@
+Defensive Policy,Challenged Trades,Win Rate (%),Recovery Rate (%),Mean Net PnL ($),Total PnL ($),Max Single Loss ($)
+1. Hard Close on Reaction Day (Stop Loss),37,37.8,0.0,-505.64,-18708.6,-3958.34
+"2. Calendar Roll Out (+30d, Same Strike kp)",37,45.9,16.2,-364.49,-13485.95,-7121.53
+"3. Roll Down & Out (+30d, Recenter Put to 0.75σ)",37,37.8,5.4,-545.45,-20181.67,-5414.85
+4. Recenter Strangle (+30d Put Down + Call Down Closer),37,51.4,18.9,-244.72,-9054.71,-4897.8
+5. Wheel Assignment & CC Ramp (Take Shares -> Sell CC at Cost),37,48.6,18.9,-162.24,-6002.79,-6795.03

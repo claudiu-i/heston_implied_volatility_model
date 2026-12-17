@@ -1,0 +1,9 @@
+ticker,sector,n_cycles,mean_atm_iv_pct,straddle_k0_win_pct,straddle_k0_pnl_sh,straddle_k0_rom_2x_pct,strangle_k1_win_pct,strangle_k1_hit50_pct,strangle_k1_pnl_sh,strangle_k1_rom_2x_pct,optimal_k,optimal_k_win_pct,optimal_k_rom_2x_pct
+UBER,Mobility/Platform,11,39.4,72.7,2.08,9.58,81.8,90.9,0.84,8.01,0.75,81.8,10.12
+ORCL,Enterprise Cloud,11,59.8,54.5,1.79,-0.11,81.8,90.9,2.2,5.4,0.75,81.8,12.88
+NFLX,Media/Tech,11,38.1,63.6,0.41,0.48,72.7,90.9,0.48,3.33,1.25,90.9,5.32
+AMZN,Mega-Cap Tech/Retail,11,35.1,63.6,0.51,-0.82,81.8,72.7,-0.16,2.78,1.0,81.8,2.78
+PLTR,AI/Defense Software,11,56.3,63.6,0.81,-0.22,81.8,81.8,0.14,1.92,0.5,72.7,3.99
+CRM,Enterprise SaaS,11,40.8,45.5,0.56,-0.46,63.6,81.8,0.42,1.39,1.0,63.6,1.39
+TSLA,Consumer/Auto-Tech,11,42.8,54.5,6.02,4.45,81.8,90.9,4.7,-0.49,0.0,54.5,4.45
+COIN,Crypto/Fintech,11,67.0,72.7,-0.37,-2.59,72.7,90.9,1.82,-3.09,1.5,90.9,3.55

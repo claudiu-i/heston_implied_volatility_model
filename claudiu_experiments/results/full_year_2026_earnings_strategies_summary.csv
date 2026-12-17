@@ -1,0 +1,23 @@
+strategy,n_trades,win_rate_pct,mean_ret_pct,median_ret_pct,std_ret_pct,profit_factor,sharpe_per_trade,sharpe_ann,sortino_ann,max_dd_pct,total_port_return_pct,ending_equity_100k
+"1. Short ATM Straddle (k=0.00, Enter 3W Prior t=-15d)",153,46.4,-8.29,-2.78,30.77,0.48,-0.27,-1.73,-1.7,-37.07,-36.47,63532.54
+"2. Short 0.50σ Strangle (k=0.50, Enter 3W Prior t=-15d)",153,46.4,-8.72,-3.32,31.12,0.49,-0.28,-1.74,-1.72,-38.32,-37.92,62077.91
+3. Short 1.00σ Strangle S0(1±IV√T) (Enter 3W Prior t=-15d),153,52.9,-6.98,4.8,24.89,0.5,-0.28,-2.0,-1.93,-32.19,-31.62,68376.03
+"4. Short ATM Straddle (k=0.00, Enter 1W Prior t=-5d)",153,51.0,-5.46,0.36,23.38,0.5,-0.23,-1.73,-1.72,-25.9,-25.74,74263.3
+"5. Short 0.50σ Strangle (k=0.50, Enter 1W Prior t=-5d)",153,54.9,-5.26,6.05,24.43,0.56,-0.22,-1.66,-1.67,-25.34,-24.99,75008.32
+"6. Short 0.75σ Strangle (k=0.75, Enter 1W Prior t=-5d)",153,59.5,-5.69,5.53,24.79,0.52,-0.23,-1.84,-1.81,-27.28,-26.72,73282.23
+7. Short 1.00σ Strangle S0(1±IV√T) (Enter 1W Prior t=-5d),153,64.1,-6.29,4.01,23.41,0.44,-0.27,-2.3,-2.16,-29.53,-28.99,71013.05
+"8. Defined-Risk 1.00σ Iron Condor (2.0σ Wings, Enter t=-5d)",153,64.7,-6.7,6.85,26.17,0.5,-0.26,-2.07,-2.0,-31.41,-30.62,69384.84
+"9. Short ATM Straddle (k=0.00, Enter Earnings Eve t=-1d)",153,47.7,-8.54,-1.04,22.33,0.32,-0.38,-2.98,-2.6,-37.25,-37.03,62965.1
+10. Short 1.00σ Strangle S0(1±IV√T) (Enter Earnings Eve t=-1d),153,54.9,-9.17,2.03,21.75,0.25,-0.42,-3.08,-2.65,-39.32,-39.12,60879.92
+11. Pre-Earnings Long Vol Run-Up Straddle (t=-10d -> Exit Eve),153,40.5,13.04,-5.41,48.08,2.68,0.27,1.89,10.92,-7.66,96.54,196544.83
+12. Pre-Earnings Long Vol Run-Up Straddle (t=-5d -> Exit Eve),153,36.6,7.29,-3.8,33.15,2.46,0.22,1.89,7.36,-5.05,46.24,146239.96
+13. Earnings-Eve Long ATM Calendar Spread (t=-1d -> Exit t=+1d),153,38.6,-22.68,-10.34,37.36,0.17,-0.61,-3.06,-2.63,-71.08,-70.84,29159.34
+14. Two-Stage Combo: Pre-Earn Run-Up + Eve 1.0σ Short Strangle,153,61.4,-1.54,1.42,16.58,0.74,-0.09,-0.8,-0.95,-9.32,-8.13,91868.82
+"15. Defined-Risk ATM Iron Butterfly (k=0, 1.0σ Wings, Enter 3W Prior t=-15d)",153,33.3,-6.93,-17.93,44.13,0.7,-0.16,-1.04,-1.16,-36.36,-32.26,67743.5
+"16. Defined-Risk 0.75σ Iron Condor (1.75σ Wings, Enter 3W Prior t=-15d)",153,47.1,-15.05,-7.48,39.06,0.41,-0.39,-2.19,-2.07,-56.64,-56.05,43945.11
+"17. Defined-Risk 1.00σ Iron Condor (2.0σ Wings, Enter 3W Prior t=-15d)",153,52.3,-10.76,5.95,28.39,0.4,-0.38,-2.44,-2.24,-44.96,-44.29,55714.21
+"18. Defined-Risk ATM Iron Butterfly (k=0, 1.0σ Wings, Enter 1W Prior t=-5d)",153,41.2,-5.41,-10.95,30.79,0.65,-0.18,-1.23,-1.36,-27.05,-25.82,74179.53
+"19. Defined-Risk 0.50σ Iron Condor (1.50σ Wings, Enter 1W Prior t=-5d)",153,52.9,-4.86,9.12,35.36,0.72,-0.14,-1.1,-1.19,-25.45,-23.83,76169.56
+"20. Defined-Risk 0.75σ Iron Condor (1.75σ Wings, Enter 1W Prior t=-5d)",153,56.9,-8.24,9.94,32.89,0.54,-0.25,-2.01,-1.95,-37.18,-36.38,63624.93
+"21. Defined-Risk ATM Iron Butterfly (k=0, 1.0σ Wings, Enter Earnings Eve t=-1d)",153,37.9,-6.62,-9.72,23.17,0.5,-0.29,-2.29,-2.24,-31.94,-30.22,69781.36
+"22. Defined-Risk 1.00σ Iron Condor (2.0σ Wings, Enter Earnings Eve t=-1d)",153,54.2,-9.98,2.97,23.01,0.33,-0.43,-2.77,-2.45,-42.14,-41.76,58239.23

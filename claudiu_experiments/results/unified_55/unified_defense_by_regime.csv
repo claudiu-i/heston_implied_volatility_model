@@ -1,0 +1,4 @@
+Gap Severity Regime,Count,Mean Gap (%),Mean 30d Rebound (%),P1 Hard Close Total ($),P2 Calendar Roll Total ($),P3 Roll Down Total ($),P4 Recenter Total ($),P5 Wheel+CC Total ($),P1 Mean ($),P4 Mean ($),P5 Mean ($)
+Mild (0% to -8%),16,-5.67,-0.44,-1433.24,1887.61,314.6,5743.01,4701.52,-89.58,358.94,293.84
+Moderate (-8% to -12%),14,-9.82,-0.15,-6879.09,-5309.73,-2955.22,5411.59,-47.72,-491.36,386.54,-3.41
+Severe (> -12%),5,-17.1,2.87,-9336.86,-3826.01,-8029.68,-6813.47,-3075.7,-1867.37,-1362.69,-615.14

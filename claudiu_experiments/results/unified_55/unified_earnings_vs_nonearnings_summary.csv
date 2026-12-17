@@ -1,0 +1,6 @@
+Window / Cycle,n_trades,win_rate_pct,mean_roi_pct,median_roi_pct,std_roi_pct,profit_factor,sharpe_per_trade,sharpe_ann,sortino_ann,max_dd_pct,total_port_return_pct,ending_equity
+Earnings 1W (t=-5d) Short 0.75σ Strangle,219,78.5,4.3,7.78,17.16,1.95,0.25,1.97,4.13,-4.05,38.47,138470.36
+Earnings 1W (t=-5d) 0.75σ Iron Condor (Hybrid),219,75.8,6.37,18.65,29.32,1.65,0.22,1.98,5.07,-8.07,60.97,160971.57
+Earnings 3W (t=-15d) 0.75σ Iron Condor,219,67.6,1.95,22.59,34.7,1.13,0.06,0.4,0.56,-22.44,14.29,114290.86
+Non-Earnings Rolling 3W Short 0.75σ Strangle,652,69.2,2.96,7.41,15.43,1.57,0.19,0.56,2.09,-11.37,94.43,194431.99
+Non-Earnings Rolling 3W 0.75σ Iron Condor,652,67.8,2.46,17.23,27.62,1.22,0.09,0.31,0.63,-24.33,69.83,169832.13

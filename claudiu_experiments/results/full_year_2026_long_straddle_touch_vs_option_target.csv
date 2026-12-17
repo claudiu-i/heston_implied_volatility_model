@@ -1,0 +1,12 @@
+long_straddle_exit_rule,category,trigger_rate_pct,win_rate_pct,mean_ret_pct,median_ret_pct,profit_factor,sharpe_ann,max_dd_pct
+1. Underlying Touch ±0.50x Breakeven Move,Underlying Touch,100.0,1.3,-15.11,-13.37,0.0,-3.53,-55.65
+2. Underlying Touch ±0.75x Breakeven Move,Underlying Touch,95.4,25.5,-13.62,-10.44,0.11,-2.97,-52.03
+3. Underlying Touch ±1.00x Breakeven Move,Underlying Touch,84.3,35.9,-5.85,-1.55,0.43,-1.55,-29.94
+4. Underlying Touch ±1.25x Breakeven Move,Underlying Touch,64.7,65.4,-2.5,22.46,0.87,-0.48,-30.94
+5. Option Mark-to-Market Profit Target +10%,Option Profit Target,59.5,61.4,15.15,16.98,1.73,1.43,-15.77
+6. Option Mark-to-Market Profit Target +20%,Option Profit Target,52.9,58.2,15.8,21.36,1.71,1.47,-15.85
+7. Option Mark-to-Market Profit Target +35%,Option Profit Target,45.1,54.9,19.75,15.91,1.84,1.74,-13.73
+8. Option Mark-to-Market Profit Target +50%,Option Profit Target,36.6,51.6,24.75,7.25,2.03,1.89,-16.02
+"9. Fixed Time Exit: Earnings Eve Close (t=-1d, Before IV Crush)",Fixed Calendar Time,100.0,28.1,-6.13,-20.98,0.69,-1.02,-37.72
+"10. Fixed Time Exit: Reaction Day Close (t=+1d, Post IV Crush)",Fixed Calendar Time,100.0,45.8,24.2,-10.21,1.95,1.8,-19.27
+11. Fixed Time Exit: Hold to Friday Expiration,Fixed Calendar Time,0.0,46.4,30.67,-5.4,2.15,1.9,-19.27
